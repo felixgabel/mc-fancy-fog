@@ -8,5 +8,10 @@
   "config.fancy_fog.underwater_fog_start": "Fog Start",
   "config.fancy_fog.underwater_fog_start.tooltip": "Where fog starts. 0% equals yourself, 100% equals Fog End distance. Negative values increase fog density.\nDefault: -25%",
   "config.fancy_fog.underwater_fog_end": "Fog End",
-  "config.fancy_fog.underwater_fog_end.tooltip": "Where fog reaches full density. 0% equals yourself, 100% equals render distance.\nDefault: 65%"
+  "config.fancy_fog.underwater_fog_end.tooltip": "Where fog reaches full density. 0% equals yourself, 100% equals render distance.\nDefault: 65%",
+  "config.fancy_fog.section.lava": "Lava",
+  "config.fancy_fog.lava_fog_start": "Fog Start",
+  "config.fancy_fog.lava_fog_start.tooltip": "Where fog starts. 0% equals yourself, 100% equals Fog End distance.\nDefault: 10%",
+  "config.fancy_fog.lava_fog_end": "Fog End",
+  "config.fancy_fog.lava_fog_end.tooltip": "Where fog reaches full density. 0% equals yourself, 100% equals render distance.\nDefault: 20%"
 }

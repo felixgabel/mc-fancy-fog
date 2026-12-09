@@ -1,0 +1,10 @@
+{
+  "default_value": 10,
+  "min": 5,
+  "max": 100,
+  "step": 5,
+  "section": "lava",
+  "section_order": 2,
+  "display_order": 0,
+  "wide": false
+}

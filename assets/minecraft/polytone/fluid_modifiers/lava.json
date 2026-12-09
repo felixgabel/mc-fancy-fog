@@ -1,0 +1,5 @@
+{
+  "targets": ["minecraft:lava", "minecraft:flowing_lava"],
+  "fog_radius": "global.renderDistance() * 16 * config('fancy_fog:lava_fog_end') / 100",
+  "fog_fade": "100 / config('fancy_fog:lava_fog_start')"
+}
