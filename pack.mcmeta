@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Clear Nether Fog - adjustable Nether fog distance (needs Polytone)",
+    "min_format": [
+      97,
+      0
+    ],
+    "max_format": 120
+  }
+}

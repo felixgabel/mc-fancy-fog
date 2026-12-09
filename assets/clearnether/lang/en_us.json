@@ -1,0 +1,7 @@
+{
+  "config.clearnether.section.fog": "Nether Fog",
+  "config.clearnether.fog_end_distance": "Fog End Distance (blocks)",
+  "config.clearnether.fog_end_distance.tooltip": "Distance at which Nether fog reaches full density. Vanilla is 96. Higher = clearer view.",
+  "config.clearnether.fog_start_ratio": "Fog Start (fraction of end)",
+  "config.clearnether.fog_start_ratio.tooltip": "Where fog begins, as a fraction of the end distance. Vanilla is roughly 0.1. Higher = sharper, clearer near view."
+}
