@@ -1,0 +1,13 @@
+{
+  "targets": [
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    "#c:is_swamp",
+    "#clifftree:is_swamp",
+    "clifftree:kelp_forest"
+  ],
+  "priority": 1,
+  "attributes_modifiers": {
+    "minecraft:visual/water_fog_end_distance": "global.renderDistance() * 16 * config('fancy_fog:underwater_fog_end') / 100 / 2"
+  }
+}

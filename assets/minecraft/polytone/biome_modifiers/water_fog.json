@@ -1,0 +1,7 @@
+{
+  "targets": ".*",
+  "attributes_modifiers": {
+    "minecraft:visual/water_fog_start_distance": "global.renderDistance() * 16 * config('fancy_fog:underwater_fog_end') / 100 * config('fancy_fog:underwater_fog_start') / 100",
+    "minecraft:visual/water_fog_end_distance": "global.renderDistance() * 16 * config('fancy_fog:underwater_fog_end') / 100"
+  }
+}

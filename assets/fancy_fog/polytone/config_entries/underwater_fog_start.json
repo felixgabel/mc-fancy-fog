@@ -1,0 +1,10 @@
+{
+  "default_value": -25,
+  "min": -50,
+  "max": 95,
+  "step": 5,
+  "section": "underwater",
+  "section_order": 1,
+  "display_order": 0,
+  "wide": false
+}
