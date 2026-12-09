@@ -1,5 +1,5 @@
 {
-  "config.better_nether_fog.section.nether": "Nether Fog",
+  "config.better_nether_fog.section.nether": "Nether",
   "config.better_nether_fog.nether_fog_start": "Fog Start",
   "config.better_nether_fog.nether_fog_start.tooltip": "Where fog starts. 0% equals yourself, 100% equals Fog End distance.\nDefault: 10%",
   "config.better_nether_fog.nether_fog_end": "Fog End",
