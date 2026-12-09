@@ -1,8 +1,8 @@
 {
   "attributes_modifiers": {
     "post_process": {
-      "minecraft:visual/fog_end_distance": "config('clear_nether:fog_end_distance')",
-      "minecraft:visual/fog_start_distance": "config('clear_nether:fog_end_distance') * config('clear_nether:fog_start_ratio')"
+      "minecraft:visual/fog_end_distance": "config('clear_nether:fog_end_distance') * 16",
+      "minecraft:visual/fog_start_distance": "config('clear_nether:fog_end_distance') * 16 * config('clear_nether:fog_start_ratio')"
     }
   }
 }

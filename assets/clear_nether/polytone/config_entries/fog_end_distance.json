@@ -1,8 +1,8 @@
 {
-  "default_value": 256,
-  "min": 32,
-  "max": 1024,
-  "step": 16,
+  "default_value": 16,
+  "min": 2,
+  "max": 64,
+  "step": 1,
   "section": "fog",
   "section_order": 0,
   "display_order": 0,
