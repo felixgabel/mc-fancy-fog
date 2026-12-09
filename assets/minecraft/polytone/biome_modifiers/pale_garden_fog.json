@@ -1,0 +1,7 @@
+{
+  "targets": ["minecraft:pale_garden"],
+  "attributes_modifiers": {
+    "minecraft:visual/fog_start_distance": "global.renderDistance() * 16 * config('fancy_fog:pale_garden_fog_end') / 100 * config('fancy_fog:pale_garden_fog_start') / 100",
+    "minecraft:visual/fog_end_distance": "global.renderDistance() * 16 * config('fancy_fog:pale_garden_fog_end') / 100"
+  }
+}

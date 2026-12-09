@@ -1,0 +1,10 @@
+{
+  "default_value": 50,
+  "min": 5,
+  "max": 100,
+  "step": 5,
+  "section": "pale_garden",
+  "section_order": 3,
+  "display_order": 1,
+  "wide": false
+}

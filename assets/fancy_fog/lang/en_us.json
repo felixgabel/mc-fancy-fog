@@ -13,5 +13,10 @@
   "config.fancy_fog.lava_fog_start": "Fog Start",
   "config.fancy_fog.lava_fog_start.tooltip": "Where fog starts. 0% equals yourself, 100% equals Fog End distance.\nDefault: 10%",
   "config.fancy_fog.lava_fog_end": "Fog End",
-  "config.fancy_fog.lava_fog_end.tooltip": "Where fog reaches full density. 0% equals yourself, 100% equals render distance.\nDefault: 20%"
+  "config.fancy_fog.lava_fog_end.tooltip": "Where fog reaches full density. 0% equals yourself, 100% equals render distance.\nDefault: 20%",
+  "config.fancy_fog.section.pale_garden": "Pale Garden",
+  "config.fancy_fog.pale_garden_fog_start": "Fog Start",
+  "config.fancy_fog.pale_garden_fog_start.tooltip": "Where fog starts. 0% equals yourself, 100% equals Fog End distance. Negative values increase fog density.\nDefault: -50%",
+  "config.fancy_fog.pale_garden_fog_end": "Fog End",
+  "config.fancy_fog.pale_garden_fog_end.tooltip": "Where fog reaches full density. 0% equals yourself, 100% equals render distance.\nDefault: 50%"
 }
