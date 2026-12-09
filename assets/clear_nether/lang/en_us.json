@@ -1,7 +1,0 @@
-{
-  "config.clear_nether.section.fog": "Small numbers = Close fog. Large numbers = Distant fog.",
-  "config.clear_nether.fog_end_distance": "Fog End (chunks)",
-  "config.clear_nether.fog_end_distance.tooltip": "Where fog reaches full density.\nDefault: 16 chunks\nVanilla: 6 chunks",
-  "config.clear_nether.fog_start_ratio": "Fog Start (0.10 = 10%)",
-  "config.clear_nether.fog_start_ratio.tooltip": "Where fog starts relative to the fog end distance.\nDefault: 10%"
-}

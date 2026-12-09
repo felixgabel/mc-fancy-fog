@@ -1,0 +1,10 @@
+{
+  "default_value": 100,
+  "min": 5,
+  "max": 100,
+  "step": 5,
+  "section": "nether",
+  "section_order": 0,
+  "display_order": 1,
+  "wide": false
+}
