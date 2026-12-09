@@ -1,7 +1,7 @@
 {
-  "config.clear_nether.section.fog": "Nether Fog",
+  "config.clear_nether.section.fog": "Smaller numbers = closer fog.\nLarger numbers = more distant fog",
   "config.clear_nether.fog_end_distance": "Fog End (in blocks)",
   "config.clear_nether.fog_end_distance.tooltip": "Distance (in blocks) at which the fog reaches full density.\nDefault: 256 blocks\nVanilla: 96 blocks",
-  "config.clear_nether.fog_start_ratio": "Fog Start (fraction of end)",
-  "config.clear_nether.fog_start_ratio.tooltip": "Where fog begins, as a fraction of the end distance. Vanilla is roughly 0.1. Higher = sharper, clearer near view."
+  "config.clear_nether.fog_start_ratio": "Fog Start (in percent: 0.1 = 10%)",
+  "config.clear_nether.fog_start_ratio.tooltip": "Percentage where fog starts relative to the fog end distance.\nDefault: 0.1 (Vanilla default)"
 }
