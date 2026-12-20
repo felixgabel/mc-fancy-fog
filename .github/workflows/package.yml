@@ -19,8 +19,8 @@ jobs:
           git archive --format=zip --output="$RUNNER_TEMP/§lFancy Fog§r§8.zip" HEAD
           zip -d "$RUNNER_TEMP/§lFancy Fog§r§8.zip" LICENSE README.md '.github/*'
           # Keep the wrapper from being a single-file archive.
-          : > "$RUNNER_TEMP/.keep"
-          python3 -m zipfile -c "$RUNNER_TEMP/UNZIP_ME.zip" "$RUNNER_TEMP/§lFancy Fog§r§8.zip" "$RUNNER_TEMP/.keep"
+          : > "$RUNNER_TEMP/.null"
+          python3 -m zipfile -c "$RUNNER_TEMP/UNZIP_ME.zip" "$RUNNER_TEMP/§lFancy Fog§r§8.zip" "$RUNNER_TEMP/.null"
       - name: Attach ZIP to release
         env:
           GH_TOKEN: ${{ github.token }}
