@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: ${{ github.event.release.tag_name }}
 
@@ -77,12 +77,13 @@ jobs:
           game-versions: '26.3'
 
       - name: Update Modrinth project description
+        shell: bash
         env:
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
           MODRINTH_PROJECT_ID: ${{ steps.publishing.outputs.modrinth_id }}
         run: |
           project_id="$(jq -rn --arg id "$MODRINTH_PROJECT_ID" '$id | @uri')"
-          jq -n --rawfile body readme.md '{body: $body}' |
+          jq -n --rawfile body README.md '{body: $body}' |
             curl --fail-with-body --silent --show-error \
               --request PATCH \
               --header "Authorization: $MODRINTH_TOKEN" \
