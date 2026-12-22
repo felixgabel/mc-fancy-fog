@@ -39,6 +39,14 @@ jobs:
             echo "::error::pack_name must contain a non-whitespace character, without paths, control or glob characters, and not start with '-'."
             exit 1
           fi
+          if ! jq -e '
+            .summary
+            | strings
+            | select(test("[^[:space:]]") and (test("[\r\n]") | not))
+          ' publishing.json > /dev/null; then
+            echo "::error::publishing.json must contain a non-empty, single-line summary."
+            exit 1
+          fi
 
           # Minecraft formatting: §l = bold, §r = reset, §8 = dark gray
           modrinth_filename="§l${pack_name}§r§8.zip"
@@ -76,14 +84,13 @@ jobs:
           loaders: minecraft
           game-versions: '26.3'
 
-      - name: Update Modrinth project description
-        shell: bash
+      - name: Update Modrinth project summary and description
         env:
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
           MODRINTH_PROJECT_ID: ${{ steps.publishing.outputs.modrinth_id }}
         run: |
           project_id="$(jq -rn --arg id "$MODRINTH_PROJECT_ID" '$id | @uri')"
-          jq -n --rawfile body README.md '{body: $body}' |
+          jq --rawfile body README.md '{description: .summary, body: $body}' publishing.json |
             curl --fail-with-body --silent --show-error \
               --request PATCH \
               --header "Authorization: $MODRINTH_TOKEN" \
