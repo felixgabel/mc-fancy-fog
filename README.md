@@ -1,31 +1,27 @@
-**_Fully adjustable fog settings with sensible defaults to improve immersion while also making regular gameplay less of a hassle!_**
-
 ## About
 
-This resource pack enhances the atmospheric experience of Minecraft with fully adjustable fog parameters, while also providing better gameplay.
-Currently, these four conditions are tweaked:
+This resource pack enhances the atmospheric experience of Minecraft with fully adjustable fog parameters for:
 
-- Water Fog
-- Lava Fog
-- Nether Fog
-- Pale Garden Fog
+- Underwater
+- Inside Lava
+- The Nether
+- The Pale Garden
 
-All of these are providing fine-tuned control over fog rendering distance. This pack lets you customize how fog appears based on your render distance and personal preferences.
+## Configuration
 
-## Features
+Fog end distance scales with your render distance, and the defaults work out of the box. You can separately adjust fog end and fog start for all of the environments listed above.
 
-- **Customizable Fog Distance** — Control exactly how far you can see through fog
-- **Render Distance Aware** — Fog scales intelligently with your render distance settings
-- **Easy Configuration** — Simple config values, no complex JSON knowledge needed
+To do that, open your resource packs and click on the Polytone icon (it looks like a paintbrush), then select "Fancy Fog".
 
-## Dependencies
+## Requirements
 
-- **Requires [Polytone](https://modrinth.com/mod/polytone)**
+- [Polytone](https://modrinth.com/mod/polytone)
 
-## Recommended Shader
+## Compatibility
 
-- Works beautifully with [Miniature Shader](https://modrinth.com/project/UaS8ROxa)
+Made for 26.3. Should work on versions back to 1.21, but this is untested.
 
-## Disclaimer
+## Recommended Shaders
 
-- Haven't tested compatability for versions below 26.3, but it should work up until 1.21.
+- [Miniature Shader](https://modrinth.com/shader/miniature-shader)
+- [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined)
